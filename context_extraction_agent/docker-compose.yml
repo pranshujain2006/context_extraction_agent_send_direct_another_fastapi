@@ -1,0 +1,21 @@
+services:
+  context-extraction-agent:
+    build: .
+    container_name: context-extraction-agent
+    ports:
+      - "8700:8700"
+    env_file:
+      - .env
+    depends_on:
+      - mongo
+
+  mongo:
+    image: mongo:7
+    container_name: context-agent-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

@@ -1,0 +1,14 @@
+{
+  "collection_name": "FunctionalAndNonFunctionalRequirements",
+  "filter": {
+    "CompanyId": "6a14671b840b868dfd6bdc75"
+  },
+  "find_many": true,
+  "limit": 10,
+  "sort": [
+    {
+      "field": "createdAt",
+      "direction": -1
+    }
+  ]
+}
